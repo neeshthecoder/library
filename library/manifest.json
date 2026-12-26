@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T00:01:09.258Z",
+  "updatedAt": "2026-12-26T01:26:45.825Z",
   "books": [
     {
       "id": "s6uorwfz7l",
@@ -1261,6 +1261,33 @@
       },
       "position": null,
       "author": "Peter Thiel & Blake Masters"
+    },
+    {
+      "id": "3kk3f33xh4",
+      "title": "The Snowball: Warren Buffett and the Business of Life",
+      "author": "Alice Schroeder",
+      "format": "epub",
+      "file": "library/books/3kk3f33xh4.epub",
+      "size": 4961297,
+      "addedAt": "2026-12-03T06:50:13.134Z",
+      "length": {
+        "pages": 1090,
+        "estimated": true
+      },
+      "cover": {
+        "dominant": "#0c0201",
+        "accent": "#bdc0c8"
+      },
+      "spine": {
+        "source": "trim",
+        "bg": "#003931",
+        "trim": "#0092af",
+        "ink": "#F8F6F1",
+        "h": 0.82,
+        "w": 0.193,
+        "font": "instrument-serif"
+      },
+      "position": null
     }
   ]
 }
