@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T04:28:26.412Z",
+  "updatedAt": "2026-12-26T04:34:39.752Z",
   "books": [
     {
       "id": "s6uorwfz7l",
@@ -749,10 +749,10 @@
         "font": "crimson-pro"
       },
       "position": {
-        "locator": "20",
-        "fraction": 0.0328719723183391,
-        "label": "20–21 of 579",
-        "updatedAt": "2026-12-26T04:28:00.879Z"
+        "locator": "24",
+        "fraction": 0.039792387543252594,
+        "label": "24–25 of 579",
+        "updatedAt": "2026-12-26T04:34:13.573Z"
       },
       "author": "Daron Acemoglu & James A. Robinson"
     },
